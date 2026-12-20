@@ -1,0 +1,34 @@
+# MotionForge AE
+
+A lightweight, read-only composition audit for Adobe After Effects. Check a single composition or an entire project before handoff.
+
+## Features
+
+- Detect missing footage and empty layer ranges.
+- Flag default composition and layer names.
+- Check composition dimensions, duration and frame rate.
+- Save a UTF-8 text report.
+
+## Install and run
+
+Download `src/MotionForge_Audit.jsx`. In After Effects, choose **File > Scripts > Run Script File**, then select the file. Open a composition or choose **All compositions**, select checks and click **Run audit**. Save the report if needed.
+
+The audit does not modify the project. Saving a report may require enabling **Allow Scripts to Write Files and Access Network** in After Effects scripting preferences. Enable it only if you trust the script.
+
+## Development
+
+The audit logic is isolated between the CORE_START and CORE_END comments. Run the core tests with Node.js 18 or newer:
+
+```sh
+node tests/core.test.cjs
+```
+
+Tests cover the logic with simulated composition objects. The ScriptUI interface and Adobe host integration require manual testing in After Effects.
+
+## Contributing
+
+Issues and pull requests are welcome. Include the After Effects version and steps to reproduce when reporting a problem.
+
+## License
+
+MIT. See LICENSE.
