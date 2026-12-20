@@ -39,3 +39,7 @@ A CEP panel for keyboard and mouse camera navigation in After Effects. Connect a
 
 - [Source and installation guide](flycam/README.md)
 - [Download v1.2 ZIP](Mia_FlyCam_WASD_v1_2.zip)
+
+## MotionForge Expressions
+
+[Expression diagnostics](expressions/README.md) scans enabled expressions for errors and can list disabled expressions. [Run the JSX script](expressions/MotionForge_Expressions.jsx) from File > Scripts > Run Script File in After Effects.
