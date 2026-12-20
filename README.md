@@ -32,3 +32,10 @@ Issues and pull requests are welcome. Include the After Effects version and step
 ## License
 
 MIT. See LICENSE.
+
+## Mia FlyCam WASD
+
+A CEP panel for keyboard and mouse camera navigation in After Effects. Connect an existing camera, adjust movement and rotation, and insert keyframes.
+
+- [Source and installation guide](flycam/README.md)
+- [Download v1.2 ZIP](Mia_FlyCam_WASD_v1_2.zip)
