@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mia FlyCam WASD</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="wrap">
+<header><span class="mark">✦</span><div><h1>Mia FlyCam <small>WASD</small></h1><p>Свободная камера для After Effects</p></div><span class="tag">AE 2025</span></header>
+<div id="status" role="status" class="status neutral">Открой композицию и создай контроллер.</div>
+<div class="actions"><button id="attach" class="primary">◎ Подключить выбранную камеру</button><button id="create">＋ Новая камера</button></div>
+<div class="actions"><button id="sync" title="Получить положение на текущем времени">↻ Считать из AE</button><button id="detach" title="Снять FlyCam Rig, сохранив камеру">↗ Detach</button></div>
+<div id="pad" class="pad" tabindex="0" aria-label="Поле управления камерой">
+  <div class="crosshair">＋</div><div class="pad-title">КЛИКНИ, ЧТОБЫ УПРАВЛЯТЬ</div>
+  <div class="pad-desc">WASD — полёт · зажми ЛКМ и двигай мышью — поворот</div>
+  <div class="pad-hint">Esc — остановить · при выходе из панели клавиши отпускаются</div>
+</div>
+<div class="grid2">
+  <section><h2>Перемещение</h2><div class="keyline"><kbd>W</kbd>/<kbd>S</kbd><span>вперёд / назад</span></div>
+  <div class="keyline"><kbd>A</kbd>/<kbd>D</kbd><span>влево / вправо</span></div>
+  <div class="keyline"><kbd>Q</kbd>/<kbd>E</kbd><span>вниз / вверх</span></div>
+  <div class="keyline"><kbd>Shift</kbd><span>ускорение ×3</span></div></section>
+  <section><h2>Повороты</h2><div class="keyline"><kbd>←</kbd>/<kbd>→</kbd><span>Yaw (по сторонам)</span></div>
+  <div class="keyline"><kbd>↑</kbd>/<kbd>↓</kbd><span>Pitch (вверх/вниз)</span></div>
+  <div class="keyline"><kbd>Z</kbd>/<kbd>C</kbd><span>Roll (наклон)</span></div>
+  <div class="keyline"><kbd>ЛКМ</kbd><span>тащи по полю</span></div></section>
+</div>
+<section class="settings">
+  <label>Скорость полёта <b id="moveVal">850</b> px/c <input id="move" type="range" min="30" max="3500" step="10" value="850"></label>
+  <label>Скорость поворота <b id="turnVal">65</b> °/c <input id="turn" type="range" min="10" max="240" step="5" value="65"></label>
+  <label>Чувствительность мыши <b id="mouseVal">0.22</b> °/px <input id="mouse" type="range" min="0.05" max="1.5" step="0.01" value="0.22"></label>
+</section>
+<section class="angles"><div class="angles-head"><h2>Точные повороты</h2><button id="zeroRoll">Обнулить крен</button></div>
+  <div class="angle-line"><span>Yaw</span><button data-turn="yaw:-5">−5°</button><output id="yaw">0°</output><button data-turn="yaw:5">+5°</button></div>
+  <div class="angle-line"><span>Pitch</span><button data-turn="pitch:-5">−5°</button><output id="pitch">0°</output><button data-turn="pitch:5">+5°</button></div>
+  <div class="angle-line"><span>Roll</span><button data-turn="roll:-5">−5°</button><output id="roll">0°</output><button data-turn="roll:5">+5°</button></div>
+</section>
+<div class="actions"><button id="keyframe" class="primary accent">◆ Поставить ключ здесь</button><button id="selectRig">Выделить Rig</button></div>
+<p class="fine">Можно подключить уже настроенную камеру: имя, Zoom, Depth of Field, Point of Interest и её собственные ключи остаются на месте. FlyCam добавляет движение через 3D Null-контроллеры. Detach снимает Rig и оставляет камеру в текущем визуальном положении. Полёт действует, когда курсор внутри панели.</p>
+<p id="coords" class="coords">X — · Y — · Z —</p>
+</div><script src="panel.js"></script></body></html>
